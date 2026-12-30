@@ -1,0 +1,1 @@
+{"name":"workflow-recovery-proof-private","private":true,"version":"0.0.0","dependencies":{"@knolo/box":"0.1.4","@knolo/cli":"6.2.14","@knolo/mcp":"0.2.7"}}
